@@ -1,0 +1,16 @@
+[
+    {
+        "type": "ingreso",
+        "amount": 1900.0,
+        "category": "sueldo",
+        "description": "pago",
+        "date": "2026-02-25 22:18"
+    },
+    {
+        "type": "gasto",
+        "amount": 900.0,
+        "category": "mensualidad",
+        "description": "cuota1",
+        "date": "2026-02-25 22:18"
+    }
+]
